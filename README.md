@@ -193,7 +193,7 @@ with single-direction filtering.
 - [x] Power BI data model and filtering validation.
 - [x] Production measures and analytical dashboard.
 - [x] DAX production measures — documented validation checkpoints completed.
-- [ ] Analytical dashboards.
+- [ ] Data quality audit.
 - [ ] Findings, conclusions, and limitations.
 - [ ] Dashboard previews and report demonstration.
 
