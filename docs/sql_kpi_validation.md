@@ -2,7 +2,7 @@
 
 > **Phase 4 · Block B** — Weighted averages, concentration and contributions
 
-🟡 **Status:** SQL execution confirmed — Blocks A–D of 05_kpi_validation.sql were executed and met their expected validation results.
+🟡 **Status:** SQL execution confirmed — Blocks A–D of the kpi validations were executed and met their expected validation results.
 
 ## 🛢️ At a Glance
 
