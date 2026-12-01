@@ -2,7 +2,7 @@
 
 > **Phase 4 · Block B** — Weighted averages, concentration and contributions
 
-🟡 **Status:** reference values; SQL execution confirmation pending.
+🟡 **Status:** SQL execution confirmed — December 1, 2026. Blocks A–D of 05_kpi_validation.sql were executed and met their expected validation results.
 
 ## 🛢️ At a Glance
 
