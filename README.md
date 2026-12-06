@@ -184,6 +184,49 @@ with single-direction filtering.
 > SQL execution confirmation remains tracked separately.
 
 ---
+
+## 📊 National Production & Growth Dashboards
+
+Two linked Power BI pages examine U.S. crude oil production:
+
+- **D1A — National production:** monthly production levels and historical trends.
+- **D1B — National growth:** year-over-year growth and contraction.
+
+The reporting-month selector updates the headline cards.
+Historical charts retain their time series for context.
+
+### July 2026 Snapshot
+
+| Indicator | Result |
+|---|---:|
+| U.S. production | 13,948 kbpd |
+| Month-over-month change | +104 kbpd |
+| Year-over-year growth | +1.63% |
+| YTD year-over-year growth | +1.98% |
+
+*kbpd = thousand barrels per day. YTD growth compares
+day-weighted averages for January–July in both years.*
+
+### National Production
+
+![National production dashboard — July 2026](images/d1a_national_production.png)
+
+<details>
+<summary><strong>View the national growth dashboard</strong></summary>
+
+![National growth dashboard — July 2026](images/d1b_national_growth.png)
+
+</details>
+
+**Validation:** numerical checkpoints match independent CSV
+recalculations. Navigation and chart exploration were reviewed;
+final adjustments and interaction checks were confirmed by
+the report author.
+
+📄 [Dashboard validation and evidence](docs/bi_national_trends_validation.md)
+
+---
+
 ## 📦 Planned Deliverables
 
 - [x] Original and prepared datasets.
@@ -191,8 +234,11 @@ with single-direction filtering.
 - [x] SQL analysis and validation scripts.
 - [x] KPI catalog and calculation rules.
 - [x] Power BI data model and filtering validation.
-- [x] Production measures and analytical dashboard.
 - [x] DAX production measures — documented validation checkpoints completed.
+- [x] National production and growth dashboards — D1A and D1B.
+- [x] National dashboard previews and validation documentation.
+- [ ] Production concentration dashboard.
+- [ ] Contribution to national growth dashboard.
 - [ ] Data quality audit.
 - [ ] Findings, conclusions, and limitations.
 - [ ] Dashboard previews and report demonstration.
@@ -226,9 +272,12 @@ us-crude-oil-production-analysis/
 │       ├── production_monthly.csv
 │       └── README.md
 ├── images/
+│   ├── d1a_national_production.png
+│   ├── d1b_national_growth.png
 │   ├── qa_model.png
 │   └── model_relationships.png
 ├── docs/
+│   ├── bi_national_trends_validation.md
 │   ├── data_dictionary.md
 │   ├── data_preparation.md
 │   ├── sql_exploratory_findings.md
