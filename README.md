@@ -6,7 +6,7 @@
 > production using public data from the U.S. Energy Information
 > Administration (EIA).
 
-**Status:** 🚧 In progress — Phase 6: DAX validation checkpoints completed; analytical dashboards in progress.
+**Status:** 🚧 In progress — Phase 6: national production and growth dashboards completed; concentration and contribution dashboards pending.
 
 **Industry:** 🛢️ Oil & Gas · Crude oil production  
 **Coverage:** 🌎 United States  
