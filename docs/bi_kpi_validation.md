@@ -1,7 +1,9 @@
 # Power BI Production KPI Validation
 
 **Phase 6 · DAX calculations**  
-**Status:** reviewed cases match reference values. Analytical dashboard design remains pending.  
+**Status:** reviewed DAX checkpoints completed. National production
+and growth dashboards completed; concentration and contribution
+dashboards pending.  
 **Consolidated:** November 5, 2026.
 
 ## Main Results
@@ -61,7 +63,8 @@
 
 Evidence consists of reviewed screenshots and user confirmation of interactive checks. It does not establish a fresh PBIX inspection, a new MySQL execution, or exhaustive testing of every filter combination.
 
-The SQL report retains its separate status: **reference values; execution confirmation pending**. Closing that validation requires executed outputs, execution date, and MySQL version. Matching Power BI figures do not replace that evidence. (MySQL Workbench, SQL)
+SQL execution of blocks A–D is recorded in [SQL KPI Validation](sql_kpi_validation.md).
+This Power BI document does not claim a separate MySQL execution.
 
 </details>
 
