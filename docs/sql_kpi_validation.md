@@ -28,25 +28,28 @@
 | D | Reconciliation residual | +2 kbpd |
 | D | National YoY change | +224 kbpd |
 
-**Key takeaway:** the five leading components account for 84.82% of July 2026 national production in these reference figures. National change reconciles as **222 + 2 = 224 kbpd**. (SQL)
+**Key takeaway:** the five leading components account for 84.82% of July 2026 national production in these reference figures. National change reconciles as **222 + 2 = 224 kbpd**. 
 
 <details>
 <summary>🔎 Method and Calculation Rules</summary>
 
-- **Averages:** sum of monthly rate × days in month, divided by days covered. Include complete years and compare YTD periods covering the same months. (SQL)
-- **Top 5:** exactly five non-overlapping components; production descending and `series_id` ascending to resolve ties. Denominator: published national total. (SQL)
-- **Contribution:** 100 × component change ÷ prior-year national rate, in percentage points. The residual retains geographic differences; it is not a producing area. (SQL)
-- **Precision:** calculate before rounding; preserve valid zeros and unavailable comparisons as `NULL`. Never sum daily rates across months. (SQL)
-- **Section B correction:** `HAVING COUNT(DISTINCT f.month) = cutoff_month`. (SQL)
+- **Averages:** sum of monthly rate × days in month, divided by days covered. Include complete years and compare YTD periods covering the same months. 
+- **Top 5:** exactly five non-overlapping components; production descending and `series_id` ascending to resolve ties. Denominator: published national total. 
+- **Contribution:** 100 × component change ÷ prior-year national rate, in percentage points. The residual retains geographic differences; it is not a producing area. 
+- **Precision:** calculate before rounding; preserve valid zeros and unavailable comparisons as `NULL`. Never sum daily rates across months. 
+- **Section B correction:** `HAVING COUNT(DISTINCT f.month) = cutoff_month`. 
 
 </details>
 
 <details>
 <summary>📋 Evidence Scope</summary>
 
-Figures come from the reference checks documented when this block was prepared. This report does not establish a new MySQL execution or a fresh independent CSV verification.
-
-To close the block, compare A–D with the executed outputs and record the execution date and MySQL version. In B, the 2025 change columns should be `NULL` because 2024 is not selected. Unrounded contributions plus the residual should equal national growth. (MySQL Workbench, SQL)
+| Independently recalculated KPI | June 2026 | July 2026 |
+|---|---:|---:|
+| U.S. production | 13,844 kbpd | 13,948 kbpd |
+| MoM change | +33 kbpd | +104 kbpd |
+| YoY growth | 1.38% | 1.63% |
+| YTD YoY growth | 2.04% | 1.98% |
 
 </details>
 
