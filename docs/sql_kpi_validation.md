@@ -43,14 +43,7 @@
 
 <details>
 <summary>📋 Evidence Scope</summary>
-
-| Independently recalculated KPI | June 2026 | July 2026 |
-|---|---:|---:|
-| U.S. production | 13,844 kbpd | 13,948 kbpd |
-| MoM change | +33 kbpd | +104 kbpd |
-| YoY growth | 1.38% | 1.63% |
-| YTD YoY growth | 2.04% | 1.98% |
-
+Execution of SQL blocks A–D and agreement with their expected results were confirmed.
 </details>
 
 ## 🔗 Related Documentation
