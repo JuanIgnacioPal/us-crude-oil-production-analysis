@@ -66,7 +66,7 @@ Explanations of the underlying causes will require additional evidence.
 | **Frequency** | Monthly |
 | **Geographic coverage** | States and federal offshore areas available in the source |
 | **Regional grouping** | Petroleum Administration for Defense Districts (PADDs), following EIA classifications |
-| **Analysis period** | January 2010–July 2026 |
+| **Analysis period** | January 2010–June 2026 |
 | **Original unit** | Thousand barrels per day (monthly average) |
 | **Analytical focus** | Trends, growth and decline, contribution, rankings, and concentration |
 
@@ -195,7 +195,7 @@ Two linked Power BI pages examine U.S. crude oil production:
 The reporting-month selector updates the headline cards.
 Historical charts retain their time series for context.
 
-### July 2026 Snapshot
+### June 2026 Snapshot
 
 | Indicator | Result |
 |---|---:|
@@ -205,16 +205,16 @@ Historical charts retain their time series for context.
 | YTD year-over-year growth | +1.98% |
 
 *kbpd = thousand barrels per day. YTD growth compares
-day-weighted averages for January–July in both years.*
+day-weighted averages for January–June in both years.*
 
 ### National Production
 
-![National production dashboard — July 2026](images/d1a_national_production.png)
+![National production dashboard — June 2026](images/d1a_national_production.png)
 
 <details>
 <summary><strong>View the national growth dashboard</strong></summary>
 
-![National growth dashboard — July 2026](images/d1b_national_growth.png)
+![National growth dashboard — June 2026](images/d1b_national_growth.png)
 
 </details>
 
