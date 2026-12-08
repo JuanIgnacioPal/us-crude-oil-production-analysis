@@ -15,7 +15,7 @@ transformation rules, indicators, quality checks, and conclusions.
 - [SQL Quality and Reconciliation](sql_quality_reconciliation.md)
 - [SQL Exploratory Findings](sql_exploratory_findings.md)
 - [SQL KPI Validation](sql_kpi_validation.md)
-- [bi_national_trends_validation.md](docs/bi_national_trends_validation.md).
+- [bi_national_trends_validation.md](bi_national_trends_validation.md).
   
 Additional documents will be added as their project phases
 are completed.
