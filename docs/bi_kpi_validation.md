@@ -52,7 +52,19 @@ dashboards pending.
 <details>
 <summary>Control Cases and Evidence Scope</summary>
 
-Execution of SQL blocks A–D and agreement with their expected results were confirmed by the report author. The execution date, MySQL server version, and executed outputs are not recorded in this repository. The table below contains independent Python recalculations of the published CSV.
+| Case | Validated behavior |
+|---|---|
+| July 2026 versus June 2026 | Monthly change +104 kbpd; growth +0.75% |
+| First month: January 2010 | Production 5,404 kbpd; unavailable earlier comparisons blank |
+| December 2025 | YTD average equals annual average: 13,662.068 kbpd |
+| August 2026, no current observation | Current production and changes blank; prior-period measures may contain data |
+| New Mexico selection | National rank remains 2; national references remain stable |
+| Reconciliation without a valid comparison | All five reconciliation measures blank |
+
+Evidence consists of reviewed screenshots and user confirmation of interactive checks. It does not establish a fresh PBIX inspection, a new MySQL execution, or exhaustive testing of every filter combination.
+
+SQL execution of blocks A–D is recorded in [SQL KPI Validation](sql_kpi_validation.md).
+This Power BI document does not claim a separate MySQL execution.
 
 </details>
 
