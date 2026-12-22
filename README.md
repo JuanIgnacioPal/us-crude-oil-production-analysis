@@ -3,7 +3,7 @@
 
 > 📊 A data analytics project exploring production trends, regional
 > differences, and the geographic concentration of U.S. crude oil
-> production using public data from the U.S. Energy Information
+> production using public data from the U.S. Energy Informationf
 > Administration (EIA).
 
 **Status:** 🚧 In progress — Phase 6: national production and growth dashboards completed; concentration and contribution dashboards pending.
@@ -227,6 +227,15 @@ the report author.
 
 ---
 
+### Production concentration
+
+In July 2026, the five leading areas produced **11,831 of 13,948 kbpd** in the U.S. (**84.82%**). Texas and New Mexico alone accounted for **58.70%** of national output. The top five share rose from about 77% in early 2010 to 84.82% in July 2026.
+
+[Map and ranking](https://github.com/JuanIgnacioPal/us-crude-oil-production-analysis/blob/main/images/d2a_production_concentration.png) · [Monthly trend](https://github.com/JuanIgnacioPal/us-crude-oil-production-analysis/blob/main/images/d2b_concentration_history.png) · [Validation](docs/bi_production_concentration_validation.md)
+
+
+---
+
 ## 📦 Planned Deliverables
 
 - [x] Original and prepared datasets.
@@ -237,7 +246,7 @@ the report author.
 - [x] DAX production measures — documented validation checkpoints completed.
 - [x] National production and growth dashboards — D1A and D1B.
 - [x] National dashboard previews and validation documentation.
-- [ ] Production concentration dashboard.
+- [x] Production concentration dashboard.
 - [ ] Contribution to national growth dashboard.
 - [ ] Data quality audit.
 - [ ] Findings, conclusions, and limitations.
