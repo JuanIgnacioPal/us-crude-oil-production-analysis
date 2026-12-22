@@ -30,4 +30,4 @@ July cards agree across both screenshots and with the prior KPI validation. The 
 
 ## D2B · Monthly trend
 
-![Monthly trend](images/d2b_concentration_history.png)
+![Monthly trend](https://github.com/JuanIgnacioPal/us-crude-oil-production-analysis/blob/main/images/d2b_concentration_history.png)
