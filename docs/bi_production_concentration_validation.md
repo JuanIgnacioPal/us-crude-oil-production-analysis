@@ -26,8 +26,8 @@ July cards agree across both screenshots and with the prior KPI validation. The 
 
 ## D2A · Map and ranking
 
-![Map and ranking](../images/d2a_production_concentration.webp)
+![Map and ranking](images/d2a_production_concentration.png)
 
 ## D2B · Monthly trend
 
-![Monthly trend](../images/d2b_concentration_history.webp)
+![Monthly trend](images/d2b_concentration_history.png)
