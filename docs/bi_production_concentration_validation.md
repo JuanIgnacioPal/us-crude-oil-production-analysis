@@ -26,7 +26,7 @@ July cards agree across both screenshots and with the prior KPI validation. The 
 
 ## D2A · Map and ranking
 
-![Map and ranking](images/d2a_production_concentration.png)
+![Map and ranking](https://github.com/JuanIgnacioPal/us-crude-oil-production-analysis/blob/main/images/d2a_production_concentration.png)
 
 ## D2B · Monthly trend
 
