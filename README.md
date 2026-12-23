@@ -6,7 +6,7 @@
 > production using public data from the U.S. Energy Informationf
 > Administration (EIA).
 
-**Status:** 🚧 In progress — Phase 6: national production and growth dashboards completed; concentration and contribution dashboards pending.
+**Status:** 🚧 In progress — Phase 6. National production, growth and concentration dashboards completed.
 
 **Industry:** 🛢️ Oil & Gas · Crude oil production  
 **Coverage:** 🌎 United States  
@@ -66,7 +66,7 @@ Explanations of the underlying causes will require additional evidence.
 | **Frequency** | Monthly |
 | **Geographic coverage** | States and federal offshore areas available in the source |
 | **Regional grouping** | Petroleum Administration for Defense Districts (PADDs), following EIA classifications |
-| **Analysis period** | January 2010–June 2026 |
+| **Analysis period** | January 2010–July 2026 |
 | **Original unit** | Thousand barrels per day (monthly average) |
 | **Analytical focus** | Trends, growth and decline, contribution, rankings, and concentration |
 
@@ -195,7 +195,7 @@ Two linked Power BI pages examine U.S. crude oil production:
 The reporting-month selector updates the headline cards.
 Historical charts retain their time series for context.
 
-### June 2026 Snapshot
+### July 2026 Snapshot
 
 | Indicator | Result |
 |---|---:|
@@ -205,7 +205,7 @@ Historical charts retain their time series for context.
 | YTD year-over-year growth | +1.98% |
 
 *kbpd = thousand barrels per day. YTD growth compares
-day-weighted averages for January–June in both years.*
+day-weighted averages for January–July in both years.*
 
 ### National Production
 
@@ -281,11 +281,15 @@ us-crude-oil-production-analysis/
 │       ├── production_monthly.csv
 │       └── README.md
 ├── images/
+│   ├── d2a_production_concentration.png
+│   ├── d2b_concentration_history.png
 │   ├── d1a_national_production.png
 │   ├── d1b_national_growth.png
 │   ├── qa_model.png
 │   └── model_relationships.png
 ├── docs/
+│   ├── bi_national_trends_validation.md
+│   ├── bi_production_concentration_validation.md
 │   ├── bi_national_trends_validation.md
 │   ├── data_dictionary.md
 │   ├── data_preparation.md
