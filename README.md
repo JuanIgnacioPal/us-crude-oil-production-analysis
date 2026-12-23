@@ -231,7 +231,16 @@ the report author.
 
 In July 2026, the five leading areas produced **11,831 of 13,948 kbpd** in the U.S. (**84.82%**). Texas and New Mexico alone accounted for **58.70%** of national output. The top five share rose from about 77% in early 2010 to 84.82% in July 2026.
 
-[Map and ranking](https://github.com/JuanIgnacioPal/us-crude-oil-production-analysis/blob/main/images/d2a_production_concentration.png) · [Monthly trend](https://github.com/JuanIgnacioPal/us-crude-oil-production-analysis/blob/main/images/d2b_concentration_history.png) · [Validation](docs/bi_production_concentration_validation.md)
+![Production concentration dashboard — July 2026](images/d2a_production_concentration.png)
+
+<details>
+<summary><strong>View production concentration history</strong></summary>
+
+![Production concentration history](images/d2b_concentration_history.png)
+
+</details>
+
+📄 [Dashboard validation and evidence](docs/bi_production_concentration_validation.md)
 
 
 ---
